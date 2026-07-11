@@ -1,0 +1,12 @@
+[
+  { "name": "Wireless Headphones", "revenue": 899.90 },
+  { "name": "Leather Backpack", "revenue": 1200.00 },
+  { "name": "Stainless Steel Bottle", "revenue": 350.00 },
+  { "name": "Mechanical Keyboard", "revenue": 1450.00 },
+  { "name": "Ergonomic Desk Chair", "revenue": 2400.00 },
+  { "name": "Minimalist Desk Lamp", "revenue": 450.00 },
+  { "name": "Smart Fitness Watch", "revenue": 1200.00 },
+  { "name": "Bluetooth Speaker", "revenue": 650.00 },
+  { "name": "USB-C Hub Adapter", "revenue": 299.99 },
+  { "name": "Programmable Coffee Maker", "revenue": 950.00 }
+]
